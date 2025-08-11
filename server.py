@@ -30,7 +30,6 @@ app.add_middleware(
 
 app.include_router(rag_core, prefix="/rag_core", tags=["RAG Basic"])
 
-@app.on_event("startup")
 async def startup_event():
     """
     Startup event to initialize resources if needed.
