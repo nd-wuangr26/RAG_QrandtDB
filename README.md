@@ -61,24 +61,77 @@ RAG_QrandtDB is an innovative system that combines retrieval-augmented generatio
 ##  Project Structure
 
 ```sh
-└── RAG_QrandtDB/
-    ├── Dockerfile
-    ├── __pycache__
-    │   └── server.cpython-310.pyc
-    ├── app
-    │   ├── __pycache__
-    │   ├── core
-    │   ├── db
-    │   ├── rag
-    │   ├── reflection
-    │   ├── save_vectordb.py
-    │   ├── sematic_router
-    │   └── startup
-    ├── compose.yaml
-    ├── font-end
-    │   └── app.py
-    ├── requirements.txt
-    └── server.py
+.
+├── app
+│   │   
+│   ├── core
+│   │   ├── chunking
+│   │   │   └── docling_chunk.py
+│   │   ├── config
+│   │   │   ├── config.py
+│   │   │   └── __pycache__
+│   │   │       └── config.cpython-310.pyc
+│   │   ├── embeding
+│   │   │   ├── base.py
+│   │   │   ├── embeddings.py
+│   │   │   ├── __init__.py
+│   │   │   └── __pycache__
+│   │   │       ├── base.cpython-310.pyc
+│   │   │       ├── embeddings.cpython-310.pyc
+│   │   │       └── __init__.cpython-310.pyc
+│   │   ├── llm
+│   │   │   ├── geminiLLM.py
+│   │   │   └── __pycache__
+│   │   │       └── geminiLLM.cpython-310.pyc
+│   │   ├── re_renk
+│   │   │   ├── core.py
+│   │   │   └── __pycache__
+│   │   │       └── core.cpython-310.pyc
+│   │   ├── schenma
+│   │   │   ├── __pycache__
+│   │   │   │   └── reponse_schenma.cpython-310.pyc
+│   │   │   └── reponse_schenma.py
+│   │   └── vector_strore
+│   │       ├── base_vectorDB.py
+│   │       └── __pycache__
+│   │           └── base_vectorDB.cpython-310.pyc
+│   ├── db
+│   │   ├── __pycache__
+│   │   │   └── qdrant_service.cpython-310.pyc
+│   │   └── qdrant_service.py
+│   ├── __pycache__
+│   │   └── server.cpython-310.pyc
+│   ├── rag
+│   │   ├── __pycache__
+│   │   │   └── rag_core.cpython-310.pyc
+│   │   └── rag_core.py
+│   ├── reflection
+│   │   ├── core.py
+│   │   └── __pycache__
+│   │       └── core.cpython-310.pyc
+│   ├── save_vectordb.py
+│   ├── sematic_router
+│   │   ├── __pycache__
+│   │   │   ├── route.cpython-310.pyc
+│   │   │   ├── sample.cpython-310.pyc
+│   │   │   └── sematic_route.cpython-310.pyc
+│   │   ├── route.py
+│   │   ├── sample.py
+│   │   └── sematic_route.py
+│   └── startup
+│       ├── __pycache__
+│       │   └── startup.cpython-310.pyc
+│       └── startup.py
+├── compose.yaml
+├── Dockerfile
+├── font-end
+│   └── app.py
+├── __pycache__
+│   └── server.cpython-310.pyc
+├── README.md
+├── requirements.txt
+└── server.py
+
 ```
 
 
